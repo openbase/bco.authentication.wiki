@@ -1,1 +1,0 @@
-[test](https://github.com/openbase/bco.authentication/wiki/test)
