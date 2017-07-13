@@ -53,7 +53,7 @@ This will register a user which is automatically appointed an administrator. The
 Now that there is an administrator in the system, you can register other users. For that, read the following chapter.
 
 The following figure shows the creation of the first administrator:
-![](Registration/sequence_create_first_user.svg)
+[[//Registration/sequence_create_first_user.svg]]
 
 ---
 
