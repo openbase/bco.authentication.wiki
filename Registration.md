@@ -53,7 +53,7 @@ This will register a user which is automatically appointed an administrator. The
 Now that there is an administrator in the system, you can register other users. For that, read the following chapter.
 
 The following figure shows the creation of the first administrator:
-!["Sequence Diagram of First User Registration"](https://github.com/openbase/bco.authentication/wiki/Registration/sequence_create_first_user.svg)
+![Sequence Diagram of First User Registration](https://rawgithub.com/openbase/bco.authentication/master/wiki/Registration/sequence_create_first_user.svg)
 
 ---
 
