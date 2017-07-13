@@ -37,18 +37,21 @@ We mentioned before that when performing an action, like turning a light bulb on
 
 ### Registration
 
-When starting BCO for the first time it will periodically print out a secret key in the terminal. This key is to be used for the registration of the first user. It ensures privacy as in encrypting the user's password during the registration process.
+When starting BCO for the first time it will periodically print out a session key in the terminal. This key is to be used for the registration of the first user. It ensures privacy as in encrypting the user's password during the registration process.
 
 `*not yet implemented*`
 To register the first user (in this case administrator), simply call
 
 	// retrieve the SessionManager
     sessionManager = dal.remote.unit.Units.getSessionManager();
+    
+    // set teporary session key
+    sessionManager.setSessionKey(sessionKey)
 
     // perform first registration
-    sessionManager.firstRegistration(username, password, secretKey);
+    sessionManager.firstRegistration(username, password);
 
-This will register a user which is automatically appointed an administrator. The provided `username` and `password` are freely chosen by the person managing the client-application and are later on used to login as this very user. The `secretKey` is the one that is displayed in the terminal upon starting BCO for the first time.
+This will register a user which is automatically appointed an administrator. The provided `username` and `password` are freely chosen by the person managing the client-application and are later on used to login as this very user. The `sessionKey` is the one that is displayed in the terminal upon starting BCO for the first time.
 
 Now that there is an administrator in the system, you can register other users. For that, read the following chapter.
 
