@@ -78,4 +78,4 @@ This can be done anytime if at least one administrator is registered in the syst
 ![](wiki/registration/sequence_create_first_user.svg)
 
 ## User creation (by an admin)
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/registration/sequence_create_user.svg)
+![](https://raw.github.com/openbase/bco.authentication/master/wiki/registration/sequence_create_user.svg)
