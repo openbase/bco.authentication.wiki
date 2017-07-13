@@ -1,10 +1,10 @@
 **TODO**: *Hier wird der Loginprozess sowie die Authentifizierung beschrieben, die dann im Hintergrund abläuft.*
 
 ## Login
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/authentication/sequence_login.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Authentication/sequence_login.svg)
 
 ## Execution of an Action incorporating Login
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/authentication/authentication_flowchart.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Authentication/authentication_flowchart.svg)
 
 ## Kerberos Authentication Protocol
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/authentication/kerberos.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Authentication/kerberos.svg)
