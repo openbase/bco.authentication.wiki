@@ -101,4 +101,3 @@ Note that you don't provide a password for the client. This is because for commu
 
 The following figure shows the creation a user or client:
 ![Sequence Diagram of User Registration](https://rawgithub.com/openbase/bco.authentication/master/wiki/Registration/sequence_create_user.svg)
-[[sequence_create_user.svg|Sequence Diagram of User Registration]]
