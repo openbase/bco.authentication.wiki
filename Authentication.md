@@ -1,1 +1,2 @@
-placeholder
+![Authentication Flowchart](https://cdn.rawgit.com/openbase/bco.authentification/2297ab89/wiki/authentication/authentication_flowchart.svg)
+![Kerberos](https://cdn.rawgit.com/openbase/bco.authentification/2297ab89/wiki/authentication/kerberos.svg)
