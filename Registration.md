@@ -40,6 +40,7 @@ We mentioned before that when performing an action, like turning a light bulb on
 When starting BCO for the first time it will periodically print out a session key in the terminal. This key is to be used for the registration of the first user. It ensures privacy as in encrypting the user's password during the registration process.
 
 `*not yet implemented*`
+
 To register the first user (in this case administrator), simply call
 
 	// retrieve the SessionManager
@@ -99,4 +100,4 @@ The registration of a client has to be performed on the client that is to be reg
 Note that you don't provide a password for the client. This is because for communication between a client and the server we use private/public key pair encryption.
 
 The following figure shows the creation a user or client:
-!["Sequence Diagram of User Registration"](https://raw.github.com/openbase/bco.authentication/wiki/Registration/sequence_create_user.svg)
+![Sequence Diagram of User Registration](https://rawgithub.com/openbase/bco.authentication/master/wiki/Registration/sequence_create_user.svg)
