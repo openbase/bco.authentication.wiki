@@ -53,7 +53,7 @@ This will register a user which is automatically appointed an administrator. The
 Now that there is an administrator in the system, you can register other users. For that, read the following chapter.
 
 The following figure shows the creation of the first administrator:
-[[/Registration/sequence_create_first_user.svg|Sequence Diagram of First User Registration]]
+[](Registration/sequence_create_first_user.svg "Sequence Diagram of First User Registration")
 
 ---
 
@@ -96,4 +96,4 @@ The registration of a client has to be performed on the client that is to be reg
 Note that you don't provide a password for the client. This is because for communication between a client and the server we use private/public key pair encryption.
 
 The following figure shows the creation a user or client:
-[[/Registration/sequence_create_user.svg|Sequence Diagram of User Registration]]
+[](Registration/sequence_create_user.svg "Sequence Diagram of User Registration")
