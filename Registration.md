@@ -1,5 +1,3 @@
-**TODO**: *Hier werden die verschiedenen Möglichkeiten zur Registrierung beschrieben.*
-
 The registration of a user is the first thing that is done on a client application after installing BCO in your home. It is necessary for the system to have at least one user to operate it. Registrating users is also done later in time when new users are added to the system. This can be done by any system administrator. This page will explain how this is done. But before that an important differentiation between users and clients must be amplified:
 
 # Users and Clients
