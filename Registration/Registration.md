@@ -46,7 +46,7 @@ To register the first user (in this case administrator), simply call
 
     // perform first registration
     // initialPassword is the password printed by BCO
-    sessionManager.firstRegistration(initialPassword, userId, userPassword);
+    sessionManager.initialRegistration(initialPassword, userId, userPassword);
 
 This will register a user which is automatically appointed an administrator. The provided `username` and `password` are freely chosen by the person managing the client-application and are later on used to login as this very user. The `sessionKey` is the one that is displayed in the terminal upon starting BCO for the first time.
 
