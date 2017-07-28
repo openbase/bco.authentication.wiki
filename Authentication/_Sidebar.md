@@ -1,0 +1,5 @@
+- [Start](https://github.com/openbase/bco.authentication/wiki/authentication)
+- [How to login a user](https://github.com/openbase/bco.authentication/wiki/authentication#how-to-login-a-user)
+- [How to keep a user logged in over long time](https://github.com/openbase/bco.authentication/wiki/authentication#how-to-keep-a-user-logged-in-over-long-time)
+    - [Keep a user logged in](https://github.com/openbase/bco.authentication/wiki/authentication#keep-a-user-logged-in)
+    - [Keep a client logged in](https://github.com/openbase/bco.authentication/wiki/authentication#keep-a-client-logged-in)

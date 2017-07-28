@@ -1,8 +1,8 @@
-The registration of a user is the first thing that is done on a client application after installing BCO in your home. It is necessary for the system to have at least one user to operate it. Registrating users is also done later in time when new users are added to the system. This can be done by any system administrator. This page will explain how this is done. But before that an important differentiation between users and clients must be amplified:
+The registration of a user is the first thing that is done on a client application after installing BCO in your home. It is necessary for the system to have at least one user to operate it. Registering users is also done later in time when new users are added to the system. This can be done by any system administrator. This page will explain how this is done. But before that an important differentiation between users and clients must be amplified:
 
 # Users and Clients
 
-BCO serves the user's requests. For example, imagine a user wants to turn on a light bulb through the sytem. For this, he sends a request to BCO which in turn checks the user's permissions and turns on the light, if the user is allowed to perform this action. To BCO there is no difference between a user and a client, but the client-application side of the whole system differentiates between those two. 
+BCO serves the user's requests. For example, imagine a user wants to turn on a light bulb through the system. For this, he sends a request to BCO which in turn checks the user's permissions and turns on the light, if the user is allowed to perform this action. To BCO there is no difference between a user and a client, but the client-application side of the whole system differentiates between those two. 
 
 Users are specified as physical users like you and me. We can log into the system and perform actions that we have the right permissions on. The permissions of a user are managed by the system administrators.
    
@@ -17,7 +17,7 @@ There are two methods that allow the system to register a new user:
 
 The first method is mandatory for the operation of the system. BCO cannot be controlled without a user. Thus, upon the first start of BCO, an initial user must be registered that is given administrator rights automatically. In other words: The first user ever created is automatically appointed a system administrator. Hurray - first come first serve.
 
-The second method is applied whenever an administrator wants to add new users to the system. These can be his family, friends, flatmates, etc. Logically this method can only be applied when there already exists at least one administrator.
+The second method is applied whenever an administrator wants to add new users to the system. These can be his family, friends, flat mates, etc. Logically this method can only be applied when there already exists at least one administrator.
 
 ## Register a user upon the first start of BCO
 
@@ -61,14 +61,14 @@ The following figure shows the creation of the first administrator:
 
 This can be done anytime if at least one administrator is registered in the system.
 
-**A user or a client cannot register itself.** Either can only be registered by an administrator. In the case of user registration an administrator has to log in and access a formular where he can input both a username and a preliminary password for the user. Given that, a user can then log into the system and perform actions that he is permitted through his user specific permissions. The registration process of a user and a client slightly differ. How they differ is clarified in both the following sections.
+**A user or a client cannot register itself.** Either can only be registered by an administrator. In the case of user registration an administrator has to log in and access a formula where he can input both a username and a preliminary password for the user. Given that, a user can then log into the system and perform actions that he is permitted through his user specific permissions. The registration process of a user and a client slightly differ. How they differ is clarified in both the following sections.
 
 ### Registration of a user
 
-As already mentioned above, an administrator has to log into the system and access some kind of formular to input the `username`, `password` and 'isAdmin' flag. While the first two inputs are self explanatory, the third `isAdmin` determines if the user should be appointed an administrator already. To then register the user through the system simply call the method `registerUser(username, password, isAdmin)` on your `SessionManager`-instance. The following code block should give a rough understanding of the procedure.
+As already mentioned above, an administrator has to log into the system and access some kind of formula to input the `username`, `password` and 'isAdmin' flag. While the first two inputs are self explanatory, the third `isAdmin` determines if the user should be appointed an administrator already. To then register the user through the system simply call the method `registerUser(username, password, isAdmin)` on your `SessionManager`-instance. The following code block should give a rough understanding of the procedure.
 
 	// retrieve the SessionManager
-	SessionManager sessionManager = dal.remote.unit.Units.getSessionManager();
+    SessionManager sessionManager = SessionManager.getInstance();
 
 	// login the administrator
     sessionManager.login(adminname, adminPassword);
@@ -85,7 +85,7 @@ The registration of a client has to be performed on the client that is to be reg
     // --- on the client's machine that is to be registered ---
 
 	// retrieve the SessionManager
-	SessionManager sessionManager = dal.remote.unit.Units.getSessionManager();
+	SessionManager sessionManager = SessionManager.getInstance();
 
 	// login the administrator
     sessionManager.login(adminname, adminPassword);

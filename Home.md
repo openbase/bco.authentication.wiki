@@ -8,4 +8,4 @@ The authentication module adds authentication and authorization capabilities to 
 - [Authentication](https://github.com/openbase/bco.authentication/wiki/authentication): How do you login with a user?
 - [Authorization](https://github.com/openbase/bco.authentication/wiki/authorization): How does authorization work?
 - [Changing-User-Settings](https://github.com/openbase/bco.authentication/wiki/changing-user-settings): How do you change settings of a user?
-- [Integration](https://github.com/openbase/bco.authentication/wiki/integration): How does this module integrate into the workflow of BCO?
+- [Integration](https://github.com/openbase/bco.authentication/wiki/integration): How does this module integrate into the work flow of BCO?
