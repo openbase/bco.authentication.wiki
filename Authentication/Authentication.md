@@ -19,6 +19,8 @@ Where `keepLoggedIn` is a boolean that tells the system if the user wants to sta
 
 There is nothing more the application on the client's machine needs to do as soon as the user is logged in. The user can now perform actions that his permission configuration allow him to.
 
+*Note*: Since a client and user can be logged in from the same application it is not necessary logging out a client prior to logging in a user, in the case of a client being already logged in on the machine. Logging out a client happens automatically when trying to login a user.
+
 Following diagram illustrates what happens during the login process in the background.
 ![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Authentication/sequence_login.svg)
 
@@ -41,3 +43,6 @@ Keeping a user logged in in general is more risky than keeping a client logged i
 ## Keep a client logged in
 
 There's nothing for the client's application to do to keep a client logged in. This happens automatically by default.
+
+Following diagram illustrates the relogging process.
+![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Authorization/sequence_action.svg)
