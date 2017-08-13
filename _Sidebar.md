@@ -1,5 +1,5 @@
+- [Integration](https://github.com/openbase/bco.authentication/wiki/integration)
 - [Registration](https://github.com/openbase/bco.authentication/wiki/registration)
 - [Authentication](https://github.com/openbase/bco.authentication/wiki/authentication)
 - [Authorization](https://github.com/openbase/bco.authentication/wiki/authorization)
 - [Accessing-User-Settings](https://github.com/openbase/bco.authentication/wiki/accessing-user-settings)
-- [Integration](https://github.com/openbase/bco.authentication/wiki/integration)
