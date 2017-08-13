@@ -2,11 +2,11 @@ This page on integration will be rather short. It will give an overview of how t
 
 The following figure shows the communication patterns performed between this module and others. 
 
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Integration/architekturplan.svg | height=150)
+![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Integration/architekturplan.svg | width=150)
 
 The arrows indicate the direction communication takes places. The Authentication module basically communicates with the [Registry](), [DAL](), and any client application (in this case [BCozy]()). 
 
-Lets start with the links seen on the bottom right. Those indicate requests from the client application that include [registering a user](../Registration), [logging in a user](../Authentication), and [accessing a user's settings](../Accessing-User-Settings). Headsup: basically, these are the only actions that you will perform with this module.
+Lets start with the links seen on the bottom right. Those indicate requests from the client application that include [registering a user](/Registration), [logging in a user](/Authentication), and [accessing a user's settings](/Accessing-User-Settings). Headsup: basically, these are the only actions that you will perform with this module.
 
 There is an important difference that you must understand when *accessing user settings*. By these settings we mean things like the user's id, password, and admin status. We don't mean other meta data like the user's username, email, address, and whatsoever. For changing such data you must access the `Registry` directly via the very top links from `BCozy` to the `Registry`. Changing those settings is not explained within the wiki of this module. Visit the [Registries' wiki]() for that. **Remember to send your Authentication Ticket within your request in this case**.
 
