@@ -1,5 +1,3 @@
-**TODO**: *Hier werden Funktionen erläutert, die es der Clientapplikation erlauben den Nutzer/Client zu manipulieren*
-
 This page lists methods that return or change user account specific settings.
 
 By changing we don't mean things like changing a user's username, email, address, etc. That is done within the [Registry](). We mean things like the user's ID, password, admin status, etc. Things that take effect on authentication and authorization.
