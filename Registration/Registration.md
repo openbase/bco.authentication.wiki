@@ -10,54 +10,28 @@ Among those users can also be clients that are identified as the hosts of client
 
 # The Registration Process
 
-There are two methods that allow the system to register a new user:
+Upon the first start of BCO, an initial user is automatically registered by the system that is given administrator rights. At the time of writing its credentials are as follows
 
-1. register a user (in this case a system administrator) upon the first start of BCO
-2. register a user after the first start of BCO
+    username: admin
+    password: admin
 
-The first method is mandatory for the operation of the system. BCO cannot be controlled without a user. Thus, upon the first start of BCO, an initial user must be registered that is given administrator rights automatically. In other words: The first user ever created is automatically appointed a system administrator. Hurray - first come first serve.
+This account can be used to appoint regular users administrators. These regular users can be his family, friends, flat mates, etc. Any administrator can appoint a regular user an administrator.
 
-The second method is applied whenever an administrator wants to add new users to the system. These can be his family, friends, flat mates, etc. Logically this method can only be applied when there already exists at least one administrator.
-
-## Register a user upon the first start of BCO
-
-### The `SessionManager`
+## The `SessionManager`
 
 Before explaining how the actual registration works, you need to know what a `SessionManager` is. It is a class that offers all kinds of methods that allow you to:
 
 - register a user/client
 - login and logout
-- delete a user/client `*not yet implemented*`
+- delete a user/client
 - change a user's password
 - appoint a user an administrator or do the opposite
 
-**The `SessionManager` will not be instantiated by yourself.** You will have to call the method `getSessionManager()` of class `Units` in package `dal.remote.unit`. The `SessionManager` will help you keep your session variables, so you won't have to bother about that.
+**The `SessionManager` will not be instantiated by yourself.** You will have to call `SessionManager.getInstance()` to get an instance of it. The instance is shared with the whole client application. The `SessionManager` will help you keep your session variables, so you won't have to bother about that.
 
-We mentioned before that when performing an action, like turning a light bulb on, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transfered to BCO automatically so that authentication and authorization also happen automatically. To make this working, the overall system needs to have at least one registered user.
+We mentioned before that when performing an action, like turning a light bulb on, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transfered to BCO automatically so that authentication and authorization also happen automatically. To make this working, the overall system needs to have at least one registered user (or the default administrator account).
 
-### Registration
-
-When starting BCO for the first time it will periodically print out a session key in the terminal. This key is to be used for the registration of the first user. It ensures privacy as in encrypting the user's password during the registration process.
-
-To register the first user (in this case administrator), simply call
-
-    // retrieve the SessionManager
-    sessionManager = SessionManager.getInstance();
-
-    // perform first registration
-    // initialPassword is the password printed by BCO
-    sessionManager.initialRegistration(initialPassword, userId, userPassword);
-
-This will register a user which is automatically appointed an administrator. The provided `username` and `password` are freely chosen by the person managing the client-application and are later on used to login as this very user. The `sessionKey` is the one that is displayed in the terminal upon starting BCO for the first time.
-
-Now that there is an administrator in the system, you can register other users. For that, read the following chapter.
-
-The following figure shows the creation of the first administrator:
-![Sequence Diagram of First User Registration](https://rawgithub.com/openbase/bco.authentication/master/wiki/Registration/sequence_create_first_user.svg)
-
----
-
-## Register a user after the first start of BCO
+## Registration
 
 This can be done anytime if at least one administrator is registered in the system.
 
@@ -71,7 +45,7 @@ As already mentioned above, an administrator has to log into the system and acce
     SessionManager sessionManager = SessionManager.getInstance();
 
 	// login the administrator
-    sessionManager.login(adminname, adminPassword);
+    sessionManager.login(adminname, adminPassword); // omit if already logged in
 
     // register the user
     sessionManager.registerUser(username, userPassword, isAdmin);
@@ -88,7 +62,7 @@ The registration of a client has to be performed on the client that is to be reg
 	SessionManager sessionManager = SessionManager.getInstance();
 
 	// login the administrator
-    sessionManager.login(adminname, adminPassword);
+    sessionManager.login(adminname, adminPassword); // omit if already logged in
 
     // register the user
     sessionManager.registerClient(clientname);
