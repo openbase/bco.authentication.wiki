@@ -4,7 +4,7 @@ Authentication allows a user to access the BCO system with permissions explicitl
 
 # How to login a user
 
-Logging in a user requires nothing more than calling an instance of the `SessionManager` and subsequently calling one of two of it's login methods. Have a code example below:
+Logging in a user requires nothing more than calling an instance of the [SessionManager](https://github.com/openbase/bco.authentication/wiki/registration#the-sessionmanager) and subsequently calling one of two of it's login methods. Have a code example below:
 
 	// retrieve the SessionManager
 	SessionManager sessionManager = SessionManager.getInstance();

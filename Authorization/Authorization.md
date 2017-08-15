@@ -1,6 +1,6 @@
 This page describes how the system handles action requests.
 
-An action is usually performed by a specific user or client. However, sometimes this could not be the case. Should this not be the case, it is persumed that no user or client is logged in. Maybe you already noticed that we have three states that we can be in:
+An action is usually performed by a specific user or client. However, sometimes this is not the case. Then it is persumed that no user or client is logged in. Maybe you already noticed that we have three states that we can be in:
 
 1. The application is not authenticated at all
 2. The application is authenticated with a client
@@ -11,3 +11,5 @@ In each of these states the system has to determine which permissions should be 
 In the first case *public permissions* are assumed. Neither user nor client are logged in so there is noone to refer to. 
 
 Obviously, in the second and third case the permissions of the client or user are assumed.
+
+However, if both a client and a user are logged in on the same machine, both their permissions are checked. Should one entity not have permissions to perform a specific action, but the other entity has the necessary permissions, then the action can be executed. If neither entity has necessary permissions, the action is not performed and an exception is returned.
