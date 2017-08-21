@@ -1,5 +1,7 @@
 This page describes how the system handles action requests.
 
+# Performing an action
+
 An action is usually performed by a specific user or client. However, sometimes this is not the case. Then it is persumed that no user or client is logged in. Maybe you already noticed that we have three states that we can be in:
 
 1. The application is not authenticated at all
@@ -14,15 +16,17 @@ Obviously, in the second and third case the permissions of the client or user ar
 
 However, if both a client and a user are logged in on the same machine, both their permissions are checked. Should one entity not have permissions to perform a specific action, but the other entity has the necessary permissions, then the action can be executed. If neither entity has necessary permissions, the action is not performed and an exception is returned.
 
+---
 
-TODO: Integrate this into wiki properly
+# Permissions in the back end
 
-Aktueller Stand:
-* Read: Status sehen (nachdem ich weiß, dass die Unit existiert) (Im Prinzip, aber nicht implementiert)
-* Write: Schalten
-* Access: Darf ich sehen, dass diese Unit existiert?
+This section is not important for front-end developers, but rather important for back-end developers. It describes the differences of the read, write, and access permissions and their implications on the user's or client's actions.
 
-Gewollter Stand:
+The implications of the permissions are very similar to those of the standard Unix permissions with only a very small deviation. 
+
+## Read
+
+The read permission allows the user or client to see if a unit exists at all. This implicates that if the user had no read access, then he would not be able to see the unit in the front-end application. If he had read access, he could see the unit and thus also see its status. Anyhow, the write and access permissions would .... TODO
 * Read: Darf ich sehen, dass diese Unit existiert?
 * Write: Eigenschaften ändern
 * Access: Schalten
