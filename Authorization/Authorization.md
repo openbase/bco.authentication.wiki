@@ -13,3 +13,16 @@ In the first case *public permissions* are assumed. Neither user nor client are 
 Obviously, in the second and third case the permissions of the client or user are assumed.
 
 However, if both a client and a user are logged in on the same machine, both their permissions are checked. Should one entity not have permissions to perform a specific action, but the other entity has the necessary permissions, then the action can be executed. If neither entity has necessary permissions, the action is not performed and an exception is returned.
+
+
+TODO: Integrate this into wiki properly
+
+Aktueller Stand:
+* Read: Status sehen (nachdem ich weiß, dass die Unit existiert) (Im Prinzip, aber nicht implementiert)
+* Write: Schalten
+* Access: Darf ich sehen, dass diese Unit existiert?
+
+Gewollter Stand:
+* Read: Darf ich sehen, dass diese Unit existiert?
+* Write: Eigenschaften ändern
+* Access: Schalten
