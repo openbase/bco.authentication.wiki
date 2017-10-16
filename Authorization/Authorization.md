@@ -2,11 +2,11 @@ This page describes what different permissions are for, whose permissions are ch
 
 # Permission types and their meaning
 
-This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus are very similar to those of the standard Unix permissions. 
+This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
 
 ## Read
 
-Read permission allow the user or client to see if a unit exists and to read its configuration. This implicates that if a user has no read permission then he is not be able to see the unit in a front-end application. If he has read permission he can see the unit and therefore also see its status. If a user has write or access permission he should also have read permission.
+Read permission allows the user or client to see if a unit exists and to read its configuration. This implicates that if a user has no read permission he is not be able to see the unit in a front-end application. If he has read permission he can see the unit and therefore also see its status. If a user has write or access permission he should also have read permission.
 
 ## Write
 
@@ -15,7 +15,6 @@ Write permission grants a user write access on a given unit. This means the user
 ## Access
 
 Access permission grants the user the ability to use units. For example, with access permission for a light bulb a user can switch it on and off. Having access permission does not imply automatic write permission.
-
 
 # Whose permissions are checked
 
