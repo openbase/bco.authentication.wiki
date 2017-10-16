@@ -1,6 +1,6 @@
 # Project Description
 
-The authentication module adds authentication and authorization capabilities to the BCO system. It provides functions to set user settings, like a password, to login with an account and to check permissions needed to perform an action.
+The authentication module adds authentication and authorization capabilities to the BCO system. It provides functions to set user settings, like a password, to login as a user and to check permissions needed to perform an action.
 
 Visit [Integration](https://github.com/openbase/bco.authentication/wiki/integration) for a brief introduction to this module.
 
