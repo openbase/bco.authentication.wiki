@@ -1,4 +1,4 @@
-This page describes what different permissions are for, whose users permissions are checked and how permissions for unit are evaluated indirectly.
+This page describes what different permissions are for, whose permissions are checked and how permissions for units can be evaluated indirectly.
 
 # Permission types and their meaning
 
