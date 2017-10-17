@@ -15,3 +15,4 @@ Currently the authentication is deactivated by default in BCO. To activate is us
 - [Authentication](https://github.com/openbase/bco.authentication/wiki/authentication): How do you login with a user?
 - [Authorization](https://github.com/openbase/bco.authentication/wiki/authorization): How does authorization work?
 - [Accessing-User-Settings](https://github.com/openbase/bco.authentication/wiki/accessing-user-settings): How do you see or change settings of a user?
+- [Development](https://github.com/openbase/bco.authentication/wiki/Development-of-authenticated-services): How to integrate authentication into a server side application?
