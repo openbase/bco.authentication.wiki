@@ -4,7 +4,7 @@ For the system it is necessary to have at least one user to operate it. Therefor
 
 BCO serves the requests of a user. Imagine a user wants to turn on a light bulb. To do this he sends a request to BCO which in turn checks his permissions and turns on the light if his permissions qualify him to do so. To BCO there is no difference between a user and a client. But the client side of the system differentiates between those two. 
 
-Users are specified as physical users like you and me. We can log into the system and perform actions that we have the right permissions for. The permissions of a user are managed by the system administrators.
+Users are specified as physical users like you and me. We can login and perform actions that we have the right permissions for. The permissions of a user are managed by the system administrators.
    
 Among those users are also clients that are identified as the hosts of client-side-software-applications like the machine running bcozy or bcomfy. This can be a touch display hanging on a wall with which everybody can control your apartment with. A system administrator can give a client as many permissions as he can give a user, although this is not recommended, as normally everybody can control a client.
 
