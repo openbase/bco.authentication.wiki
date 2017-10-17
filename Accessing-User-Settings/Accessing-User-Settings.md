@@ -1,10 +1,8 @@
-This page lists methods that return or change user account specific settings.
+This page lists methods that return or change user account specific settings. In this case user account specific settings mean relevant information for the authorization process which are the password and the admin flag of a user. For other data like the email address or username have a look at the [Registry Wiki](https://github.com/openbase/bco.registry/wiki).
 
-By changing we don't mean things like changing a user's username, email, address, etc. That is done within the [Registry](). We mean things like the user's ID, password, admin status, etc. Things that take effect on authentication and authorization.
+For all methods listed below it is always necessary that a user or client is logged in. Furthermore some methods require the currently logged in user to be an administrator. Therefore in the beginning of each section it is mentioned if it is necessary to be logged in as an administrator.
 
-In the following sections we always assume that some kind of user or client is logged in that is allowed to perform given action. In the beginning of each section we will shortly mention which permissions are necessary to perform given action.
-
-Additionally all methods listed here are always performed on an instance of the SessionManager on the client side. For obtaining an instance remember:
+Additionally all methods listed are always performed on an instance of the SessionManager on the client side. For obtaining an instance remember:
 
     SessionManager sessionManager = SessionManager.getInstance();
 
@@ -20,27 +18,27 @@ This method checks if the currently logged in user is an administrator or not. N
 
 > A user or an administrator has to be logged in
 
-    sessionManager.changeCredentials(String id, String oldPassword, String newPassword)
+    sessionManager.changeCredentials(String userId, String oldPassword, String newPassword)
 
-This method allows a logged in user to change its own password. If you set `id = null` the id will be set automatically to the currently logged in user.
-As an administrator you can also change the password of another user. For that, simply plug in the id of the user.  
+This method allows a logged in user to change his own password. If you set `id = null` the id will be set automatically to the currently logged in user.
+As an administrator you can also change the password of other users. For that, simply plug in the id of the user whose password should be changed.  
 
 ## Appoint a user an admin (or the opposite way)
 
 > An administrator has to be logged in
 
-    sessionManager.setAdministrator(String id, boolean shouldBeAdministrator)
+    sessionManager.setAdministrator(String userId, boolean isAdmin)
 
-Appoints a regular user with `id` an administrator or revokes the status. That depends on the boolean `shouldBeAdministrator`. Note that an administrator cannot revoke its own rights. This ensures that there is always at least one administrator active in the whole system. Obiously, given user with `id` must exist.
+Appoints a regular user with `userId` an administrator or revokes the status. That depends on the boolean `isAdmin`. Note that an administrator cannot revoke its own rights. This ensures that there is always at least one administrator active in the whole system.
 
 ## How does all of this work in detail? 
 
 The following diagram shows how changing a user's password works in detail. Basically, this is also how all the other methods work in the background.
 
 1. The `SessionManager` checks if the entity performing the request is logged in and forwards the request to the `AuthenticationController`
-2. The `AuthenticationController` verifies that entity peforming the request has the necessary permissions
+2. The `AuthenticationController` verifies that the entity performing the request has the necessary permissions
 3. (In this case it also checks if the old password was correct)
-4. Also, the `AuthenticationController` updates its internal representations of the user in its own credential store
-5. It then returns the authenticator ticket that is necessary for keeping the user's session active
+4. Then the `AuthenticationController` updates its internal representations of the user in its own credential store
+5. In the end it returns the updated ticket that is necessary for keeping the user's session active
 
 ![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Changing-User-Settings/sequence_change_credentials.svg)
