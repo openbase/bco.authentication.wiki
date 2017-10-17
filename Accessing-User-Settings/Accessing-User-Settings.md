@@ -29,16 +29,16 @@ As an administrator you can also change the password of other users. For that, s
 
     sessionManager.setAdministrator(String userId, boolean isAdmin)
 
-Appoints a regular user with `userId` an administrator or revokes the status. That depends on the boolean `isAdmin`. Note that an administrator cannot revoke its own rights. This ensures that there is always at least one administrator active in the whole system.
+Appoints a regular user with `userId` an administrator or revokes the status. That depends on the boolean `isAdmin`. Note that an administrator cannot revoke his own rights. This ensures that there is always at least one administrator active in the whole system.
 
 ## How does all of this work in detail? 
 
-The following diagram shows how changing a user's password works in detail. Basically, this is also how all the other methods work in the background.
+The following diagram shows how changing the password of a user works in detail. This also illustrates the background processes of all the other methods.
 
 1. The `SessionManager` checks if the entity performing the request is logged in and forwards the request to the `AuthenticationController`
 2. The `AuthenticationController` verifies that the entity performing the request has the necessary permissions
 3. (In this case it also checks if the old password was correct)
 4. Then the `AuthenticationController` updates its internal representations of the user in its own credential store
-5. In the end it returns the updated ticket that is necessary for keeping the user's session active
+5. In the end it returns an updated ticket that is necessary for keeping the current session active
 
 ![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Changing-User-Settings/sequence_change_credentials.svg)
