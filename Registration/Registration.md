@@ -1,73 +1,73 @@
-The registration of a user is the first thing that is done on a client application after installing BCO in your home. It is necessary for the system to have at least one user to operate it. Registering users is also done later in time when new users are added to the system. This can be done by any system administrator. This page will explain how this is done. But before that an important differentiation between users and clients must be amplified:
+For the system it is necessary to have at least one user to operate it. Therefore the system will register a default administrator on its first start. This default administrator is able to add new user to the system. This page will explain how this is done. But before that an important differentiation between users and clients is amplified.
 
 # Users and Clients
 
-BCO serves the user's requests. For example, imagine a user wants to turn on a light bulb through the system. For this, he sends a request to BCO which in turn checks the user's permissions and turns on the light, if the user is allowed to perform this action. To BCO there is no difference between a user and a client, but the client-application side of the whole system differentiates between those two. 
+BCO serves the requests of a user. Imagine a user wants to turn on a light bulb. To do this he sends a request to BCO which in turn checks his permissions and turns on the light if his permissions qualify him to do so. To BCO there is no difference between a user and a client. But the client side of the system differentiates between those two. 
 
-Users are specified as physical users like you and me. We can log into the system and perform actions that we have the right permissions on. The permissions of a user are managed by the system administrators.
+Users are specified as physical users like you and me. We can log into the system and perform actions that we have the right permissions for. The permissions of a user are managed by the system administrators.
    
-Among those users can also be clients that are identified as the hosts of client-side-software-applications, such as the machine running bcozy or bcomfy. For example, this can be a touch display hanging on a wall with which everybody can control your apartment with. A system administrator can give a client as many permissions as he can give a user, although this is not recommended, as normally everybody can control a client.
+Among those users are also clients that are identified as the hosts of client-side-software-applications like the machine running bcozy or bcomfy. This can be a touch display hanging on a wall with which everybody can control your apartment with. A system administrator can give a client as many permissions as he can give a user, although this is not recommended, as normally everybody can control a client.
 
 # The Registration Process
 
-Upon the first start of BCO, an initial user is automatically registered by the system that is given administrator rights. At the time of writing its credentials are as follows
+Upon the first start of BCO an initial user with administrator rights is automatically registered by the system. Its credentials are as follows:
 
     username: admin
     password: admin
 
-This account can be used to appoint regular users administrators. These regular users can be his family, friends, flat mates, etc. Any administrator can appoint a regular user an administrator.
+This account can be used to register new users and appoint regular users administrators. These regular users can be his family, friends, flat mates and so on. Any administrator can appoint a regular user an administrator.
 
 ## The `SessionManager`
 
-Before explaining how the actual registration works, you need to know what a `SessionManager` is. It is a class that offers all kinds of methods that allow you to:
+Before explaining how the actual registration works, you need to know what a `SessionManager` is. It is a class that offers all kinds of methods that allow to:
 
 - register a user/client
 - login and logout
 - delete a user/client
-- change a user's password
+- change the password of a user
 - appoint a user an administrator or do the opposite
 
-**The `SessionManager` will not be instantiated by yourself.** You will have to call `SessionManager.getInstance()` to get an instance of it. The instance is shared with the whole client application. The `SessionManager` will help you keep your session variables, so you won't have to bother about that.
+**The `SessionManager` will not be instantiated by yourself.** You will have to call `SessionManager.getInstance()` to get an instance of it. The instance is shared on the client application. The `SessionManager` will help you keep your session variables so that you do not have to bother about that.
 
-We mentioned before that when performing an action, like turning a light bulb on, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transfered to BCO automatically so that authentication and authorization also happen automatically. To make this working, the overall system needs to have at least one registered user (or the default administrator account).
+We mentioned before that when performing an action, like turning a light bulb on, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transferred to BCO automatically so that authentication and authorization can be performed. To make this working the overall system needs to have at least one registered user e.g. the default administrator account.
 
 ## Registration
 
-This can be done anytime if at least one administrator is registered in the system.
+**A user or a client cannot register itself.** Either can only be registered by an administrator. In the case of user registration an administrator has to log in and access a formula where he can input both a userId and a preliminary password for the user. Afterwards the user can login and perform actions that he has permissions for. The registration process of a user and a client slightly differ. How they differ is clarified in both the following sections.
 
-**A user or a client cannot register itself.** Either can only be registered by an administrator. In the case of user registration an administrator has to log in and access a formula where he can input both a username and a preliminary password for the user. Given that, a user can then log into the system and perform actions that he is permitted through his user specific permissions. The registration process of a user and a client slightly differ. How they differ is clarified in both the following sections.
+**Note**: Registration of new users can only be done by an administrator because this way user data like the password can be encrypted. Therefore it is always necessary to have at least one administrator in the system.
 
 ### Registration of a user
 
-As already mentioned above, an administrator has to log into the system and access some kind of formula to input the `username`, `password` and 'isAdmin' flag. While the first two inputs are self explanatory, the third `isAdmin` determines if the user should be appointed an administrator already. To then register the user through the system simply call the method `registerUser(username, password, isAdmin)` on your `SessionManager`-instance. The following code block should give a rough understanding of the procedure.
+As mentioned above an administrator has to login and access some kind of formula to input the `userId`, `password` and 'isAdmin' flag. While the first two inputs are self explanatory the third `isAdmin` determines if the user should be appointed an administrator. To register the user through simply call the method `registerUser(userId, password, isAdmin)` on your `SessionManager`-instance. The following code block gives rough understanding of the procedure.
 
-	// retrieve the SessionManager
+    // retrieve the SessionManager
     SessionManager sessionManager = SessionManager.getInstance();
 
-	// login the administrator
-    sessionManager.login(adminname, adminPassword); // omit if already logged in
+    // login the administrator
+    sessionManager.login(adminId, adminPassword); // omit if already logged in
 
     // register the user
-    sessionManager.registerUser(username, userPassword, isAdmin);
+    sessionManager.registerUser(userId, userPassword, isAdmin);
 
-The registration of a user can be performed by any administrator on any client-application offering a suitable GUI. Upon registration, the user's password is hashed and sent to the server while being encrypted within the administrator's session to make sure no third party can listen and acquire the user's password. The server then saves the client's `username` and `password hash` in it's server credential store. Saving the `username` and `password hash` on the client-application side is left to the application, because saving techniques differ across different platforms (Android, Linux, iOS, etc).
+The registration of a user can be performed by any administrator on any client-application offering a suitable GUI. Upon registration the password of the user is hashed and sent to the server while being encrypted within the session of the administrator to make sure no third party can listen and acquire the password. Then the server saves the `userId` and `password hash` in its credential store. Saving the `userId` and `password hash` on the client-application side is left to the application because saving techniques differ across different platforms (Android, Linux, iOS, etc).
 
 ### Registration of a client
 
-The registration of a client has to be performed on the client that is to be registered. I.e. the administrator has to be logged in on the machine running the client-application. This is because upon registration a `private/public key pair` is automatically generated by the client. The `private key` is saved on the client-application's credential store along the `clientname`. The `public key` is sent to the server which then saves it in the server's credential store along the `clientname`. The client name is also manually chosen by the administrator. The following code block should give a rough understanding of the procedure.
+The registration of a client has to be performed on the client that is to be registered. So the administrator has to be logged in on the machine running the client-application. This is because upon registration a `private/public key pair` is automatically generated by the client. The `private key` is saved in the client-application's credential store along the `clientId`. The `public key` is sent to the server which saves it in the its credential store along the `clientId`. The following code block should give a rough understanding of the procedure.
 
-    // --- on the client's machine that is to be registered ---
+    // --- on the client that is to be registered ---
 
-	// retrieve the SessionManager
-	SessionManager sessionManager = SessionManager.getInstance();
+    // retrieve the SessionManager
+    SessionManager sessionManager = SessionManager.getInstance();
 
-	// login the administrator
-    sessionManager.login(adminname, adminPassword); // omit if already logged in
+    // login the administrator
+    sessionManager.login(adminId, adminPassword); // omit if already logged in
 
-    // register the user
-    sessionManager.registerClient(clientname);
+    // register the client
+    sessionManager.registerClient(clientId);
 
-Note that you don't provide a password for the client. This is because for communication between a client and the server we use private/public key pair encryption.
+Note that you do not provide a password for the client. This is because for communication between a client and the server private/public key pair encryption is used.
 
 The following figure shows the creation a user or client:
 ![Sequence Diagram of User Registration](https://rawgithub.com/openbase/bco.authentication/master/wiki/Registration/sequence_create_user.svg)
