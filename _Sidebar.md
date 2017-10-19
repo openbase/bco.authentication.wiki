@@ -3,3 +3,4 @@
 - [Authentication](https://github.com/openbase/bco.authentication/wiki/authentication)
 - [Authorization](https://github.com/openbase/bco.authentication/wiki/authorization)
 - [Accessing-User-Settings](https://github.com/openbase/bco.authentication/wiki/accessing-user-settings)
+- [Development](https://github.com/openbase/bco.authentication/wiki/Development-of-authenticated-services)

@@ -1,0 +1,1 @@
+- [Start](https://github.com/openbase/bco.authentication/wiki/integration)

@@ -1,7 +1,7 @@
 - [Start](https://github.com/openbase/bco.authentication/wiki/registration)
 - [Users and Clients](https://github.com/openbase/bco.authentication/wiki/registration#users-and-clients)
 - [The Registration Process](https://github.com/openbase/bco.authentication/wiki/registration#the-registration-process)
-    - [The `SessionManager`](https://github.com/openbase/bco.authentication/wiki/registration#the-sessionmanager)
+    - [The SessionManager](https://github.com/openbase/bco.authentication/wiki/registration#the-sessionmanager)
     - [Registration](https://github.com/openbase/bco.authentication/wiki/registration#registration)
         - [Registration of a user](https://github.com/openbase/bco.authentication/wiki/registration#registration-of-a-user)
         - [Registration of a client](https://github.com/openbase/bco.authentication/wiki/registration#registration-of-a-client)

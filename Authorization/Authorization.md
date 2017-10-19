@@ -1,6 +1,6 @@
 This page describes what different permissions are for, whose permissions are checked and how permissions for units can be evaluated indirectly.
 
-# Permission types and their meaning
+# Permission Types and Their Meaning
 
 This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
 
@@ -16,7 +16,7 @@ Write permission grants a user write access on a given unit. This means the user
 
 Access permission grants the user the ability to use units. For example, with access permission for a light bulb a user can switch it on and off. Having access permission does not imply automatic write permission.
 
-# Whose permissions are checked
+# Whose Permissions Are Checked
 
 There are four different cases:
 
