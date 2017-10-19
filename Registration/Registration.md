@@ -6,7 +6,7 @@ BCO serves the requests of a user. Imagine a user wants to turn on a light bulb.
 
 Users are specified as physical users like you and me. We can login and perform actions that we have the right permissions for. The permissions of a user are managed by the system administrators.
    
-Among those users are also clients that are identified as the hosts of client-side-software-applications like the machine running bcozy or bcomfy. This can be a touch display hanging on a wall with which everybody can control your apartment with. A system administrator can give a client as many permissions as he can give a user, although this is not recommended, as normally everybody can control a client.
+Among those users are also clients that are identified as the hosts of client-side-software-applications like the machine running bcozy or bcomfy. This can be a touch display hanging on a wall with which everybody can control your apartment. A system administrator can give a client as many permissions as he can give a user, although this is not recommended, as normally everybody can control a client.
 
 # The Registration Process
 
@@ -17,7 +17,7 @@ Upon the first start of BCO an initial user with administrator rights is automat
 
 This account can be used to register new users and appoint regular users administrators. These regular users can be his family, friends, flat mates and so on. Any administrator can appoint a regular user an administrator.
 
-## The `SessionManager`
+## The SessionManager
 
 Before explaining how the actual registration works, you need to know what a `SessionManager` is. It is a class that offers all kinds of methods that allow to:
 
@@ -29,7 +29,7 @@ Before explaining how the actual registration works, you need to know what a `Se
 
 **The `SessionManager` will not be instantiated by yourself.** You will have to call `SessionManager.getInstance()` to get an instance of it. The instance is shared on the client application. The `SessionManager` will help you keep your session variables so that you do not have to bother about that.
 
-We mentioned before that when performing an action, like turning a light bulb on, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transferred to BCO automatically so that authentication and authorization can be performed. To make this working the overall system needs to have at least one registered user e.g. the default administrator account.
+We mentioned before that when performing an action, like turning on a light bulb, a user must have the right permissions to do so. The `SessionManager` ensures that all necessary user information is transferred to BCO automatically so that authentication and authorization can be performed. To make this working the overall system needs to have at least one registered user e.g. the default administrator account.
 
 ## Registration
 
@@ -39,7 +39,7 @@ We mentioned before that when performing an action, like turning a light bulb on
 
 ### Registration of a user
 
-As mentioned above an administrator has to login and access some kind of formula to input the `userId`, `password` and 'isAdmin' flag. While the first two inputs are self explanatory the third `isAdmin` determines if the user should be appointed an administrator. To register the user through simply call the method `registerUser(userId, password, isAdmin)` on your `SessionManager`-instance. The following code block gives rough understanding of the procedure.
+As mentioned above an administrator has to login and access some kind of formula to input the `userId`, `password` and `isAdmin` flag. While the first two inputs are self explanatory the third `isAdmin` determines if the user should be appointed an administrator. To register the user simply call the method `registerUser(userId, password, isAdmin)` on your `SessionManager`-instance. The following code block gives a rough understanding of the procedure.
 
     // retrieve the SessionManager
     SessionManager sessionManager = SessionManager.getInstance();

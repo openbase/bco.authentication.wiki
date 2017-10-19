@@ -1,6 +1,6 @@
-*Note*: On this page a user and a client are both referenced to as a user. When we write about the client in specific, we will make that explicit.
+*Note*: On this page a user and a client are both referenced to as a user. When we write about the client in specific it will be made explicit.
 
-Authentication allows a user to access the BCO system with permissions explicitly specified for the given user. However, not every actions requires that a user is logged int. Some actions, as specified by the system administrators, can be executed with so called *other permissions*. Such actions can be performed by anyone and without being logged in. More on that on the [authorization page](https://github.com/openbase/bco.authentication/wiki/Authorization).
+Authentication allows a user to access the BCO system with permissions explicitly specified for the given user. However, not every actions requires that a user is logged in. Some actions, as specified by the system administrators, can be executed with so called *other permissions*. Such actions can be performed by anyone and without being logged in. More on that on the [authorization page](https://github.com/openbase/bco.authentication/wiki/Authorization).
 
 # How to login a user
 
