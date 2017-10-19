@@ -4,7 +4,7 @@ The authentication module adds authentication and authorization capabilities to 
 
 Visit [Integration](https://github.com/openbase/bco.authentication/wiki/integration) for a brief introduction to this module.
 
-Currently the authentication is deactivated by default in BCO. To activate is use:
+Currently the authentication is deactivated by default in BCO. To activate it use:
 
     bco --authentication
 
