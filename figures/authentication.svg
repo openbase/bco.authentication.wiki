@@ -13,7 +13,7 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="authentication_flowchart.svg">
+   sodipodi:docname="authentication.svg">
   <metadata
      id="metadata1208">
     <rdf:RDF>
@@ -37,12 +37,12 @@
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:window-width="1920"
-     inkscape:window-height="1141"
+     inkscape:window-height="1029"
      id="namedview1204"
      showgrid="false"
-     inkscape:zoom="0.98163058"
-     inkscape:cx="960.58031"
-     inkscape:cy="1066.2502"
+     inkscape:zoom="0.49081529"
+     inkscape:cx="739.01721"
+     inkscape:cy="685.07562"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -2647,12 +2647,12 @@
        id="text3988"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
-         id="tspan3990"
          x="1168.3811"
-         y="135.50676">Authenticator</tspan><tspan
+         y="135.50676"
+         id="tspan3992">AUTHENTICATOR</tspan><tspan
          sodipodi:role="line"
          x="1168.3811"
          y="158.94426"
-         id="tspan3992">Controller</tspan></text>
+         id="tspan4791">CONTROLLER</tspan></text>
   </g>
 </svg>

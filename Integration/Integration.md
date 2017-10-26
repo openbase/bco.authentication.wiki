@@ -2,7 +2,7 @@ This page on integration gives an overview of how the authentication module is w
 
 The following figure shows the communication performed between this module and others. 
 
-![](https://rawgithub.com/openbase/bco.authentication/master/wiki/Integration/architekturplan.svg)
+![](https://rawgithub.com/openbase/bco.authentication.wiki/master/figures/architecture.svg)
 
 The arrows indicate the direction communication takes places. The authentication module basically communicates with the [Registry](https://github.com/openbase/bco.registry), [DAL](https://github.com/openbase/bco.dal) and any client application (in this case [BCozy](https://github.com/openbase/bco.bcozy)). 
 
