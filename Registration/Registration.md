@@ -70,4 +70,4 @@ The registration of a client has to be performed on the client that is to be reg
 Note that you do not provide a password for the client. This is because for communication between a client and the server private/public key pair encryption is used.
 
 The following figure shows the creation a user or client:
-![Sequence Diagram of User Registration](https://rawgithub.com/openbase/bco.authentication.wiki/figures/create_user.svg)
+![Sequence Diagram of User Registration](https://rawgithub.com/openbase/bco.authentication/figures/create_user.svg)

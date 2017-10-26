@@ -23,13 +23,13 @@ There is nothing else the application on the client machine has to do after the 
 *Note*: Since a client and user can be logged in from the same application it is not necessary to log out a client prior to logging in a user.
 
 Following diagram illustrates what happens during the login process in the background.
-![](https://rawgithub.com/openbase/bco.authentication.wiki/master/figures/login.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/figures/login.svg)
 
 Following diagram illustrates the login process and a subsequent request to performing an action on the system.
-![](https://rawgithub.com/openbase/bco.authentication.wiki/master/figures/authentication.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/figures/authentication.svg)
 
 Following diagram illustrates the Kerberos algorithm that is used to authenticate / login a user.
-![](https://rawgithub.com/openbase/bco.authentication.wiki/master/figures/kerberos.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/figures/kerberos.svg)
 
 # How to keep a user logged in over long time
 
@@ -46,4 +46,4 @@ Keeping a user logged in is in general more risky than keeping a client logged i
 There's nothing for the client application to do to keep a client logged in. This happens automatically by default.
 
 Following diagram illustrates the relogging process.
-![](https://rawgithub.com/openbase/bco.authentication.wiki/master/figures/action.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/figures/action.svg)
