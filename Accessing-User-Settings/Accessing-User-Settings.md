@@ -41,4 +41,4 @@ The following diagram shows how changing the password of a user works in detail.
 4. Then the `AuthenticationController` updates its internal representations of the user in its own credential store
 5. In the end it returns an updated ticket that is necessary for keeping the current session active
 
-![](https://rawgithub.com/openbase/bco.authentication/master/figures/change_credentials.svg)
+![](https://rawgithub.com/openbase/bco.authentication/master/docs/res/figures/change_credentials.svg)
