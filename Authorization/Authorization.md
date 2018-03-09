@@ -4,9 +4,25 @@ This page describes what different permissions are for, whose permissions are ch
 
 This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
 
+Locations/Directories:
+
+|   | Unix         | BCO  |
+| - |:------------:| :-----:|
+| R | read content | read internal unit configs |
+| W | write        | change configuration |
+| X | access       | change status/apply actions & see internal unit ids |
+
+Units/Files:
+
+|   | Unix    | BCO                         |
+| - |:-------:| :-------------------------: |
+| R | read    | read status                 |
+| W | write   | change configuration        |
+| X | execute | change status/apply actions |
+
 ## Read
 
-Read permission allows the user or client to see if a unit exists and to read its configuration. This implicates that if a user has no read permission he is not be able to see the unit in a front-end application. If he has read permission he can see the unit and therefore also see its status. If a user has write or access permission he should also have read permission.
+Read permission allows the user or client to see the status of a unit e.g. if a light is turned on. If a user has write or access permission he should also have read permission.
 
 ## Write
 
