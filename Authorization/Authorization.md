@@ -4,17 +4,17 @@ This page describes what different permissions are for, whose permissions are ch
 
 This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
 
-Locations/Directories:
+**Location Permissions**
 
-|   | Unix         | BCO  |
+|   | Unix Directories | BCO Locations  |
 | - |:------------:| :-----:|
 | R | read content | read internal unit configs |
 | W | write        | change configuration |
 | X | access       | change status/apply actions & see internal unit ids |
 
-Units/Files:
+**Unit Permissions**
 
-|   | Unix    | BCO                         |
+|   | Unix Files | BCO Units                        |
 | - |:-------:| :-------------------------: |
 | R | read    | read status                 |
 | W | write   | change configuration        |
