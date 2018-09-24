@@ -23,6 +23,7 @@ This section describes the differences of read, write, and access permissions an
 ## Read
 
 Read permission allows the user or client to see the status of a unit e.g. if a light is turned on. If a user has write or access permission he should also have read permission.
+Everyone always has read permissions on the root location.
 
 ## Write
 
