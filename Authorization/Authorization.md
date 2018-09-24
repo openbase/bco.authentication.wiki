@@ -9,7 +9,7 @@ This section describes the differences of read, write, and access permissions an
 |   | Unix Directories | BCO Locations  |
 | - |:------------:| :-----:|
 | R | read content | read internal unit configs |
-| W | write        | change configuration |
+| W | write        | change configuration of the location |
 | X | access       | change status/apply actions & see internal unit ids |
 
 **Unit Permissions**
@@ -17,7 +17,7 @@ This section describes the differences of read, write, and access permissions an
 |   | Unix Files | BCO Units                        |
 | - |:-------:| :-------------------------: |
 | R | read    | read status                 |
-| W | write   | change configuration        |
+| W | write   | change configuration of the unit       |
 | X | execute | change status/apply actions |
 
 ## Read
